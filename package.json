@@ -1,0 +1,30 @@
+{
+  "name": "speak",
+  "version": "1.0.0",
+  "description": "Real-time speech to text",
+  "main": "main.js",
+  "scripts": {
+    "start": "open node_modules/electron/dist/Electron.app --args \"$PWD\"",
+    "build": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.speak.app",
+    "productName": "Speak",
+    "mac": {
+      "category": "public.app-category.utilities",
+      "target": "dmg",
+      "entitlements": "entitlements.plist",
+      "entitlementsInherit": "entitlements.plist"
+    },
+    "extraMetadata": {
+      "main": "main.js"
+    }
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
